@@ -1,0 +1,14 @@
+The src/ folder contains two network applications:
+
+(1) A file transfer application over TCP: server transfers an image file to client, which is displayed on the client's terminal.
+
+(2) A DNS application using UDP: client sends the domain name to server and server returns back IP(s).
+
+To run these programs do the following:
+
+(1) ./compile.sh — this will create 4 binaries: dns_udp_server, dns_udp_client, file_transfer_tcp_server, file_transfer_tcp_client
+
+(2) Open a terminal and run the server using ./file_transfer_tcp_server or ./dns_udp_server
+
+(3) Open another terminal and run the client using ./file_transfer_tcp_client <server hostname or IP> or ./dns_udp_client <server hostname or IP>
+    If server and client are running on the same machine, server hostname would simply be “localhost” (and server IP address would be "127.0.0.1").
